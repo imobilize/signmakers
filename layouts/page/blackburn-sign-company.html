@@ -4,35 +4,38 @@
 
     <div class="mt-6 md:mt-12">
 
-        <!-- Section header -->
+        <!-- Section header: primary keyword in the H1, location + phone above the fold -->
         <div class="text-center pb-6 md:pb-12">
+            <span class="inline-flex rounded-lg py-1 px-4 mb-6 text-sm bg-ice font-bold uppercase tracking-wider text-secondary-700">Blackburn sign company since 1946</span>
             <h1 class="text-4xl md:text-5xl font-bold mb-6 border-y [border-image:linear-gradient(to_right,transparent,--theme(--color-slate-300/.8),transparent)1] aos-init aos-animate"
-                data-aos="zoom-y-out" data-aos-delay="150">Are You Looking For <br class="max-lg:hidden">A Blackburn
-                Sign
-                Company?</h1>
+                data-aos="zoom-y-out" data-aos-delay="150">Sign Makers in Blackburn</h1>
             <div class="max-w-3xl mx-auto">
-                <p class="text-lg text-gray-700 mb-8 aos-init aos-animate" data-aos="zoom-y-out" data-aos-delay="300">
-                    Looking to make your brand stand out? Our Blackburn-based sign company is your perfect
-                    partner for high-impact, custom signage solutions.<br /><br />
-                    With over 70 years of experience and a passion for sign
-                    craftsmanship, we specialize in designing, producing, and installing everything from bold storefront
-                    signs to eye-catching pub signs and striking illuminated displays. We combine cutting-edge
-                    technology with traditional skills to deliver signage that not only looks incredible but also drives
-                    real results for your business.<br /><br /> Whether you're a small local shop or a large
-                    corporation, we offer
-                    tailored services to meet your exact needs — with fast turnaround times, competitive pricing, and
-                    unbeatable customer support.
+                <p class="text-lg text-gray-700 mb-6 aos-init aos-animate" data-aos="zoom-y-out" data-aos-delay="300">
+                    The Sign Makers are a local sign company on Chapel Street in Blackburn. We design, make and fit
+                    shop signs, pub signs, illuminated and LED signs, built-up letters, office and safety signs for
+                    businesses in Blackburn, Darwen and across Lancashire.
                 </p>
-                <p class="text-lg font-medium text-gray-700 mb-8 aos-init aos-animate" data-aos="zoom-y-out"
-                    data-aos-delay="300">
-                    Check out some of the
-                    signs we have made
-                    below.</p>
+                <p class="text-lg text-gray-700 mb-8 aos-init aos-animate" data-aos="zoom-y-out" data-aos-delay="300">
+                    Every sign is made in our own Blackburn workshop and installed by our own team, so you deal with
+                    one local sign maker from the first sketch to the final fixing.
+                </p>
+                <div class="flex flex-col mb-6 space-y-4 sm:flex-row sm:justify-center sm:space-y-0 sm:space-x-4">
+                    <a href="tel:+441254580166"
+                        class="inline-flex justify-center items-center py-3 px-6 text-base cta-label text-center text-white rounded-lg bg-primary hover:bg-primary-600">Call 01254 580166</a>
+                    <a href="/request-quote/"
+                        class="inline-flex justify-center items-center py-3 px-6 text-base cta-label text-center text-white bg-secondary rounded-lg border border-secondary hover:bg-secondary-700">Get a Free Quote</a>
+                </div>
+                <p class="text-base text-gray-700">12-14 Chapel Street, Blackburn, Lancashire BB2 2EH</p>
             </div>
         </div>
 
     </div>
 </div>
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 pb-6 text-center">
+    <h2 class="text-2xl md:text-3xl tracking-tight font-extrabold text-gray-900">Signs we have made in Blackburn</h2>
+</div>
+
 
 
 <section class="px-2 mx-auto pb-12">
@@ -43,7 +46,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Cafe Sign Blackburn" src="{{ $large }}" srcset="
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Cafe Sign Blackburn" src="{{ $large }}" srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
             {{- with $large -}}, {{.}} 768w{{- end -}}">
@@ -54,7 +57,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Blackburn Industrial Sign" src="{{ $large }}" srcset="
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Blackburn Industrial Sign" src="{{ $large }}" srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
             {{- with $large -}}, {{.}} 768w{{- end -}}">
@@ -65,7 +68,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Blackburn College Sign" src="{{ $large }}" srcset="
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Blackburn College Sign" src="{{ $large }}" srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
             {{- with $large -}}, {{.}} 768w{{- end -}}">
@@ -78,7 +81,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Brownhill Pub Sign Blackburn" src="{{ $large }}" srcset="
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Brownhill Pub Sign Blackburn" src="{{ $large }}" srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
             {{- with $large -}}, {{.}} 768w{{- end -}}">
@@ -89,7 +92,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Starkey Arms Pub Sign Blackburn" src="{{ $large }}"
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Starkey Arms Pub Sign Blackburn" src="{{ $large }}"
                     srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
@@ -101,7 +104,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="King Street Accountants Sign Blackburn"
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="King Street Accountants Sign Blackburn"
                     src="{{ $large }}" srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
@@ -115,7 +118,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Westholme School Sign Blackburn" src="{{ $large }}"
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Westholme School Sign Blackburn" src="{{ $large }}"
                     srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
@@ -127,7 +130,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Blackburn Royal Oak Pub Sign" src="{{ $large }}" srcset="
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Blackburn Royal Oak Pub Sign" src="{{ $large }}" srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
             {{- with $large -}}, {{.}} 768w{{- end -}}">
@@ -138,7 +141,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Icotherm Blackburn Sign" src="{{ $large }}" srcset="
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Icotherm Blackburn Sign" src="{{ $large }}" srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
             {{- with $large -}}, {{.}} 768w{{- end -}}">
@@ -151,7 +154,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Gym Sign Blackburn" src="{{ $large }}" srcset="
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Gym Sign Blackburn" src="{{ $large }}" srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
             {{- with $large -}}, {{.}} 768w{{- end -}}">
@@ -162,7 +165,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Exemplary Care Outdoor Sign Blackburn" src="{{ $large }}"
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Exemplary Care Outdoor Sign Blackburn" src="{{ $large }}"
                     srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
@@ -174,7 +177,7 @@
                 {{ $small := (.Resize "300x webp q100").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q100").RelPermalink }}
                 {{ $large := (.Resize "700x webp q100").RelPermalink }}
-                <img class="h-auto max-w-full rounded-lg" alt="Haggate Pub Sign Blackburn" src="{{ $large }}" srcset="
+                <img loading="lazy" class="h-auto max-w-full rounded-lg" alt="Haggate Pub Sign Blackburn" src="{{ $large }}" srcset="
             {{- with $small -}}, {{.}} 300w{{- end -}}
             {{- with $medium -}}, {{.}} 550w{{- end -}}
             {{- with $large -}}, {{.}} 768w{{- end -}}">
@@ -183,6 +186,7 @@
         </div>
     </div>
 </section>
+
 
 {{ partial "customer-navigation.html" . }}
 
@@ -193,7 +197,7 @@
                 class="mb-4 text-2xl md:text-3xl lg:text4xl  tracking-tight font-extrabold text-gray-900 dark:text-white">
                 Why Clients Prefer
                 Us To Make Their Signs</h2>
-            <p class="mb-4 text-gray-500 sm:text-xl dark:text-gray-400">Our clientele range from
+            <p class="mb-4 text-gray-500 sm:text-xl dark:text-gray-400">Our clients range from
                 the likes of JW Lees Pubs right the way through to small businesses, restaurants and cafes in the heart
                 of Blackburn town.
             </p>
@@ -209,7 +213,7 @@
                 <blockquote class="mx-auto mb-8 max-w-2xl text-gray-500 dark:text-gray-400">
                     <h3 class="text-lg font-semibold text-gray-900 dark:text-white">Smooth Planning And High Quality
                         Finish</h3>
-                    <p class="my-4">"About Signs have done a fantastic job with re-signing our site. They were very
+                    <p class="my-4">"[The Sign Makers] have done a fantastic job with re-signing our site. They were very
                         good value and delivered excellent service.</p>
                     <p class="my-4">Highly efficient planning made the
                         two days of fitting proceed very smoothly and the outcomes are high quality.
@@ -241,7 +245,7 @@
                         professionally and with a smile.</p>
                     </p>
                     <p class="my-4">I always feel that we are part of a team and that
-                        everyone at About Signs really cares about my projects, that means a lot to both
+                        everyone at [The Sign Makers] really cares about my projects, that means a lot to both
                         me and my clients. I would recommend them to anyone!"</p>
                 </blockquote>
                 <figcaption class="flex justify-center items-center space-x-3">
@@ -262,8 +266,7 @@
     <div class="w-full mx-auto pb-8 px-4">
         <h2
             class="text-center mb-16 text-2xl md:text-3xl lg:text4xl tracking-tight font-extrabold text-gray-900 dark:text-white">
-            Sign Making
-            Services
+            Sign Making Services in Blackburn
         </h2>
         <div class="grid gap-14 md:grid-cols-3 md:gap-5">
             <div class="border rounded-xl bg-white p-6 text-center">
@@ -308,7 +311,7 @@
                         </g>
                     </svg>
                 </div>
-                <h3 class="text-darken mb-3 text-xl font-medium lg:px-14">SIGN DESIGN</h3>
+                <h3 class="text-darken mb-3 text-xl font-medium lg:px-14">Sign Design</h3>
                 <p class="px-4 text-gray-500">We can design your sign and ensure that it enhances your brand presence.
                     From exterior business signs, interior office signs to event and exhibition displays. We even have
                     professional Sign Writers that specialise in custom hand-painted Lettering.</p>
@@ -355,7 +358,7 @@
                     </svg>
 
                 </div>
-                <h3 class=" text-darken mb-3 text-xl font-medium lg:px-14 ">SIGN MANUFACTURE</h3>
+                <h3 class=" text-darken mb-3 text-xl font-medium lg:px-14 ">Sign Manufacture</h3>
                 <p class=" px-4 text-gray-500">Our craftsmen have over 54 years of expertise between them in creating
                     business signs. They are experts in their field and produce high quality signs in house tailored
                     specifically to the needs of our clients. Whether its a custom led sign or traditional acrylic
@@ -400,7 +403,7 @@
                     </svg>
 
                 </div>
-                <h3 class="text-darken mb-3 pt-3 text-xl font-medium lg:h-14 lg:px-14">SIGN INSTALLATION</h3>
+                <h3 class="text-darken mb-3 pt-3 text-xl font-medium lg:h-14 lg:px-14">Sign Installation</h3>
                 <p class="px-4 text-gray-500">Our professional installation guys are ready to install on site once signs
                     have been completed to specification.</p>
             </div>
@@ -408,6 +411,106 @@
 
     </div>
 </section>
+
+<section class="bg-gray-50 py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <h2 class="text-center mb-6 text-2xl md:text-3xl tracking-tight font-extrabold text-gray-900">Signs we make for Blackburn businesses</h2>
+        <p class="max-w-3xl mx-auto text-center text-lg text-gray-700 mb-8">From a single shop fascia on a Blackburn high street to a full signage scheme across several sites, these are the signs local businesses ask us for most.</p>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="border border-gray-200 rounded-xl bg-white p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2"><a class="hover:underline" href="/sign-manufacturing/built-up-letters-and-signs/">Shop signs and fascia signs</a></h3>
+                <p class="text-gray-700">Shopfront fascias, projecting signs and built-up letters for shops, cafes, takeaways and salons.</p>
+            </div>
+            <div class="border border-gray-200 rounded-xl bg-white p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2"><a class="hover:underline" href="/led-displays/">Illuminated and LED signs</a></h3>
+                <p class="text-gray-700">Halo-lit and face-lit letters, LED light boxes and illuminated projecting signs that work after dark.</p>
+            </div>
+            <div class="border border-gray-200 rounded-xl bg-white p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2"><a class="hover:underline" href="/portfolio/">Pub signs</a></h3>
+                <p class="text-gray-700">Traditional painted and modern pub signage, including work for local pubs such as the Starkey Arms, Royal Oak and Brownhill.</p>
+            </div>
+            <div class="border border-gray-200 rounded-xl bg-white p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2"><a class="hover:underline" href="/sign-manufacturing/flat-cut-letters-and-signs/">Office and reception signs</a></h3>
+                <p class="text-gray-700">Flat cut letters, reception logos and door signs for offices, practices and showrooms.</p>
+            </div>
+            <div class="border border-gray-200 rounded-xl bg-white p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2"><a class="hover:underline" href="/wayfinding-signs/">School, college and wayfinding signs</a></h3>
+                <p class="text-gray-700">Entrance, directional and site signage for schools, colleges and business parks, like our work for Blackburn College and Westholme School.</p>
+            </div>
+            <div class="border border-gray-200 rounded-xl bg-white p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2"><a class="hover:underline" href="/regulatory-signs-and-safety-signs/">Safety and industrial signs</a></h3>
+                <p class="text-gray-700">Health and safety, regulatory and accessible signs for factories, warehouses and construction sites.</p>
+            </div>
+            <div class="border border-gray-200 rounded-xl bg-white p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2"><a class="hover:underline" href="/custom-banners/">Banners and printed signs</a></h3>
+                <p class="text-gray-700">PVC banners, hoardings and large format prints for openings, events and building sites.</p>
+            </div>
+            <div class="border border-gray-200 rounded-xl bg-white p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2"><a class="hover:underline" href="/interior-decor-signs/">Interior signs and wall graphics</a></h3>
+                <p class="text-gray-700">Feature walls, window graphics and interior branding for shops, gyms and offices.</p>
+            </div>
+            <div class="border border-gray-200 rounded-xl bg-white p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2"><a class="hover:underline" href="/sign-installation/">Sign installation</a></h3>
+                <p class="text-gray-700">Our own installers fit every sign we make, and can survey your site before work starts.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-8">
+        <div>
+            <h2 class="mb-6 text-2xl md:text-3xl tracking-tight font-extrabold text-gray-900">Visit our Blackburn sign workshop</h2>
+            <address class="not-italic text-lg text-gray-700 space-y-4">
+                <p><strong>The Sign Makers</strong><br>12-14 Chapel Street<br>Blackburn<br>Lancashire<br>BB2 2EH</p>
+                <p>Phone: <a class="text-primary hover:underline" href="tel:+441254580166">01254 580166</a><br>
+                   Email: <a class="text-primary hover:underline" href="mailto:sales@thesignmakers.com">sales@thesignmakers.com</a></p>
+            </address>
+            <h3 class="mt-8 mb-4 text-xl font-semibold text-gray-900">Areas we cover from Blackburn</h3>
+            <p class="text-lg text-gray-700">Blackburn, Darwen, Accrington, Oswaldtwistle, Great Harwood, Rishton, Clitheroe,
+                Haslingden, Burnley, Preston, Chorley, Bolton and the rest of Lancashire and the North West. We also
+                make and install signs right across the UK.</p>
+        </div>
+        <div>
+            <iframe title="Map showing The Sign Makers, 12-14 Chapel Street, Blackburn BB2 2EH"
+                src="https://maps.google.com/maps?q=12-14%20Chapel%20Street%2C%20Blackburn%20BB2%202EH&z=15&output=embed"
+                class="w-full h-80 md:h-96 rounded-xl border border-gray-200" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</section>
+
+{{- $faqs := slice
+  (dict "q" "Do I need planning permission for a shop sign in Blackburn?" "a" "Many signs need advertisement consent from Blackburn with Darwen Borough Council, especially illuminated signs and signs in conservation areas. Some small non-illuminated fascia signs can go up without it. We will tell you whether your sign is likely to need consent and can help you put the drawings together for the application.")
+  (dict "q" "How much does a shop sign cost?" "a" "It depends on the size, materials, lighting and how difficult the sign is to fit. We give every Blackburn customer a free, fixed quote after we understand the job, so you know the full cost before anything is made.")
+  (dict "q" "Do you install the signs you make?" "a" "Yes. Our own installation team fits every sign we make, from small door plaques to large illuminated fascias that need access equipment.")
+  (dict "q" "Can I visit your workshop in Blackburn?" "a" "Yes. We are at 12-14 Chapel Street, Blackburn BB2 2EH. Call 01254 580166 before you come so the right person is free to talk through your sign.")
+  (dict "q" "Do you only make signs for businesses in Blackburn?" "a" "No. Blackburn is our home, but we make and install signs across Lancashire, the North West and the rest of the UK.")
+-}}
+<section class="bg-gray-50 py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <h2 class="text-center mb-8 text-2xl md:text-3xl tracking-tight font-extrabold text-gray-900">Blackburn sign questions</h2>
+        <div class="space-y-4">
+            {{- range $faqs }}
+            <details class="border border-gray-200 rounded-xl bg-white p-6">
+                <summary class="text-lg font-semibold text-gray-900 cursor-pointer"><h3 class="inline">{{ .q }}</h3></summary>
+                <p class="mt-4 text-gray-700">{{ .a }}</p>
+            </details>
+            {{- end }}
+        </div>
+    </div>
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {{- range $i, $f := $faqs }}{{ if $i }},{{ end }}
+    { "@type": "Question", "name": {{ $f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ $f.a | jsonify }} } }
+    {{- end }}
+  ]
+}
+</script>
 
 <section class="py-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
@@ -428,7 +531,7 @@
             <div class="py-12 md:py-20 px-4 md:px-12">
                 <h2
                     class="text-3xl md:text-4xl text-gray-200 font-bold mb-6 md:mb-12 border-y [border-image:linear-gradient(to_right,transparent,--theme(--color-slate-700/.7),transparent)1]">
-                    Create Your Next Sign With The Sign Makers</h2>
+                    Talk to a Blackburn Sign Maker</h2>
                 <div>
                     <p class="text-white pb-4">
                         Are you ready to join the many businesses that have elevated their brand's visibility in
@@ -439,7 +542,7 @@
                         solutions that make your business stand out.
                     </p>
                     <p class="text-white pb-4">
-                        Contact us today for a free consultation
+                        Call 01254 580166 or ask for a free quote online.
                     </p>
                 </div>
                 <div class="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center">

@@ -6,11 +6,11 @@ language: en
 description: "Family-run sign makers since 1946. Meet the team that designs, makes and installs bespoke signs for UK businesses from our Blackburn and London offices."
 image: "images/sign-makers-card.png"
 images: ["images/sign-makers-card.png"]
-keywords: ["Sign design", "sign printing", "sign consultancy", "Sign maintenance", "Sign repair"]
+keywords: ["Sign makers Blackburn", "Sign company Blackburn", "Sign design", "sign printing", "sign consultancy", "Sign maintenance", "Sign repair"]
 type: page
 layout: about
 sitemap:
   changefreq: monthly
   priority: 1.0
-seoTitle: "About Us | Sign Makers Since 1946 | The Sign Makers"
+seoTitle: "About Our Blackburn Sign Makers | Since 1946 | The Sign Makers"
 ---
