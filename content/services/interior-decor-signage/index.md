@@ -8,8 +8,8 @@ featuredImage: "images/11.jpg"
 image: "images/11.jpg"
 images: ["images/1.jpg","images/2.jpg","images/3.jpg","images/4.jpg"]
 image1: "images/interior-decor-sign-makers.jpg"
-image2: "images/sports-custom-interior-signs.png"
-image3: "images/medical-signs.png"
+image2: "images/sports-custom-interior-signs.jpg"
+image3: "images/medical-signs.jpg"
 image16: "images/4.jpg"
 
 keywords: ["Interior Signs", "Indoor Signs"]
@@ -38,7 +38,7 @@ benefits:
 description3: "In a world where impressions matter, Sign Makers stands as your dedicated ally, shaping a brand identity that resonates with your audience. Let us be the brushstrokes that paint your business narrative across the canvas of consumer consciousness."
 heading4: "Spa Rooms, Gym and  Athletic sport centers - Interior Signs"
 paragraph4: "Custom signs make your facility welcoming and easy to navigate, improving user experience and safety. They guide clients to specific rooms, equipment, or services, reducing confusion and enhancing comfort. For your business, these signs boost your brand, create a cohesive look, and share important information like safety rules and class times, keeping users informed and safe. Investing in custom signs shows professionalism and care, encouraging clients to return."
-image4: "images/business-signs.png"
+image4: "images/business-signs.jpg"
 heading5: "Medical Facility Interior Signs"
 paragraph5: "Custom signs are key for smooth navigation, patient comfort, and safety. They reduce stress by providing clear directions, preventing patients from getting lost or missing appointments. These signs improve efficiency for your facility by easing patient flow and reducing staff interruptions. Well-designed signs also strengthen your brand and build trust with patients, creating a safe and efficient environment that boosts satisfaction."
 heading6: "Business Entryway Interior Signs"
@@ -46,7 +46,7 @@ paragraph6: "Custom entryway signs make a strong first impression, enhance brand
 "
 heading7: "Restaurants Interior Signs"
 paragraph7: "Custom signs for restaurants are essential in creating an inviting atmosphere, attracting diners, and enhancing the overall dining experience. These signs can capture the attention of passersby, drawing them in with visually appealing designs that reflect the restaurant's unique style and cuisine. By providing clear and attractive signage, restaurants can stand out in a crowded market, making it easier for potential customers to choose their establishment over competitors. For your business, custom restaurant signs can significantly boost brand recognition, promote special offers, and communicate important information such as menu highlights, hours of operation, and safety measures.Additionally, well-placed signs can improve the flow of customers within the restaurant, guiding them to seating areas, restrooms, and exits, thereby enhancing the overall efficiency and ambiance. Investing in custom signs is crucial because they not only help in creating a memorable first impression but also contribute to building a strong brand identity, encouraging repeat visits, and ultimately driving increased revenue."
-image5: "images/resturant-signs-makers.png"
+image5: "images/resturant-signs-makers.jpg"
 color: "bg-gradient-to-br from-secondary-200 via-primary-100 to-secondary-200"
 ---
 

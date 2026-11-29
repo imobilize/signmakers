@@ -13,7 +13,7 @@
                 <p class="text-xl md:text-special  font-base my-6 mb-6 w-full md:w-1/2 text-center md:text-left">Don't let the hustle and bustle of the new year
                     overwhelm your signage plans. At Sign Makers, we ensure your business stands out with professionally
                     crafted signs that leave a lasting impression.</p>
-                {{ with resources.Get "images/special-discount.png" }}
+                {{ with resources.Get "images/special-discount.jpg" }}
                 {{ $small := (.Resize "400x webp q80").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q80").RelPermalink }}
                 {{ $large := (.Resize "900x webp q80").RelPermalink }}
@@ -42,7 +42,7 @@
         </div>
         <div class="flex items-center flex-col lg:flex-row w-full md:px-20 px-0 space-x-6">
             <div class="w-1/2">
-                {{ with resources.Get "images/craftsmen.png" }}
+                {{ with resources.Get "images/craftsmen.jpg" }}
                 {{ $small := (.Resize "400x webp q80").RelPermalink }}
                 {{ $medium := (.Resize "550x webp q80").RelPermalink }}
                 {{ $large := (.Resize "900x webp q80").RelPermalink }}
